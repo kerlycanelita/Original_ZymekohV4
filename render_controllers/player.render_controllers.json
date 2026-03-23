@@ -1,0 +1,30 @@
+{
+    "format_version": "1.8.0",
+    "render_controllers": {
+        "controller.render.player.third_person": {
+            "is_hurt_color": {
+                "r": 0.525,
+                "g": "variable.hurt_time = query.life_time; return 0.0;",
+                "b": 0,
+                "a": 0.6 // idk but yea java
+            },
+            "geometry": "Geometry.default",
+            "materials": [ { "*": "Material.default" } ],
+            "textures": [ "Texture.default" ],
+            "part_visibility": [
+                { "*": true },
+                { "helmet": "variable.helmet_layer_visible" },
+                { "leftLegging": "variable.leg_layer_visible" },
+                { "rightLegging": "variable.leg_layer_visible" },
+                { "leftBoot": "variable.boot_layer_visible" },
+                { "rightBoot": "variable.boot_layer_visible" },
+                { "leftSock": "variable.boot_layer_visible && variable.leg_layer_visible" },
+                { "rightSock": "variable.boot_layer_visible && variable.leg_layer_visible" },
+                { "bodyArmor": "variable.chest_layer_visible && !query.has_cape" },
+                { "leftArmArmor": "variable.chest_layer_visible && !query.has_cape" },
+                { "rightArmArmor": "variable.chest_layer_visible && !query.has_cape" },
+                { "belt": "variable.chest_layer_visible && variable.leg_layer_visible" }
+            ]
+        }
+    }
+}

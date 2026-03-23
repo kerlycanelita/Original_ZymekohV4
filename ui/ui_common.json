@@ -1,0 +1,26 @@
+//Pulled from AgentMindStorm (@agentms_) and LukasPlaysGames (@MCGaming_Lukas)'s Java Aspects
+{
+  "namespace": "common",
+  "ui_error_fix": {},
+
+  "item_renderer": {
+    "$item_renderer_binding_condition|default": "none",
+    "modifications": [
+      {
+        "array_name": "bindings",
+        "operation": "remove",
+        "where": {
+          "binding_name": "#item_pickup_time"
+        }
+      }
+    ]
+  },
+  "flying_item_renderer": {
+    "property_bag": {
+      "#flying_item_renderer": false
+    }
+  },
+  "highlight_slot_panel/white_border": {
+    "ignored": true
+  }
+}
