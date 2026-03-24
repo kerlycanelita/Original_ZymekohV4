@@ -1,30 +1,30 @@
 {
-    "format_version": 2,
-    "header": {
-        "description": " ",
-        "name": "§k§5§liiii§r§5§l§5Zymekoh private Pack V4§k§5§liiii",
-        "uuid": "d337bb77-8366-4e49-b263-aaf1a217781e",
-        "version": [
-            1,
-            0,
-            7
-        ],
-        "min_engine_version": [
-            1,
-            26,
-            3
-        ]
-    },
-    "modules": [
-        {
-            "description": " Original H13 Modified by Zymekoh",
-            "type": "resources",
-            "uuid": "57706de9-cc25-423e-b7f6-c37e7d78ad87",
-            "version": [
-                1,
-                0,
-                7
-            ]
-        }
-    ]
+    "format_version":  2,
+    "header":  {
+                   "description":  "Zymekoh Bedrock PvP Pack",
+                   "name":  "Zymekoh Private Pack V4",
+                   "uuid":  "d337bb77-8366-4e49-b263-aaf1a217781e",
+                   "version":  [
+                                   1,
+                                   0,
+                                   7
+                               ],
+                   "min_engine_version":  [
+                                              1,
+                                              16,
+                                              0
+                                          ]
+               },
+    "modules":  [
+                    {
+                        "description":  " Original H13 Modified by Zymekoh",
+                        "type":  "resources",
+                        "uuid":  "57706de9-cc25-423e-b7f6-c37e7d78ad87",
+                        "version":  [
+                                        1,
+                                        0,
+                                        7
+                                    ]
+                    }
+                ]
 }
