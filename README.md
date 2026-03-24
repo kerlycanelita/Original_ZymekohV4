@@ -1,16 +1,16 @@
-# Original Zymekoh V4
+ï»¿# Original Zymekoh V4
 
 Resource pack para **Minecraft Bedrock**.
 
 ## Incluye
 - Crosshair personalizado.
-- Sonidos críticos ajustados.
-- Sonidos de explosión para crystal y nexo.
-- End crystal morado y sin flotación.
-- Totem ligeramente más pequeño.
+- Sonidos criticos ajustados.
+- Sonidos de explosion para crystal y nexo.
+- End crystal morado y sin flotacion.
+- Totem ligeramente mas pequeno.
 
-## Versión
-- 1.0.7
+## Version
+- 1.0.8
 
 ## Uso
 Importa el `.mcpack` y ponlo en prioridad alta.
