@@ -10,7 +10,6 @@
 	},
 	"events": {
 		"critical_sound": {"sound_effect": {"event_name": "deny"}} 
-//the sound event 'deny' is changed because I could not create a 'sound event'
 	},
 	
 	"components": {

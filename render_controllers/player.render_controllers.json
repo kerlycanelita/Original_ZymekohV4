@@ -6,7 +6,7 @@
                 "r": 0.525,
                 "g": "variable.hurt_time = query.life_time; return 0.0;",
                 "b": 0,
-                "a": 0.6 // idk but yea java
+                "a": 0.6 
             },
             "geometry": "Geometry.default",
             "materials": [ { "*": "Material.default" } ],

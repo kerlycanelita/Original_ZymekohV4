@@ -10,7 +10,7 @@ Resource pack para **Minecraft Bedrock**.
 - Totem ligeramente mas pequeno.
 
 ## Version
-- 1.0.8
+- 1.0.9
 
 ## Uso
 Importa el `.mcpack` y ponlo en prioridad alta.
