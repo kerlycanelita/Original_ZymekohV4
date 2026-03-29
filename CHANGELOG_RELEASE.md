@@ -1,7 +1,6 @@
 # Cambios
 
-- Crosshair visible
-- Critico activo
-- Crystal morado
-- Explosion rapida
-- Nexo sincronizado
+- Totem update
+- UUID refresh
+- Version bump 1.0.10
+- Clean V5 build

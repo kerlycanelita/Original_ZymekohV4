@@ -3,16 +3,16 @@
   "header": {
     "name": "Zymekoh Private Pack V4",
     "description": "Bedrock PvP resource pack by Zymekoh",
-    "uuid": "d527f8e4-abe1-4851-8fa1-e8f49ca8a75c",
-    "version": [1, 0, 9],
+    "uuid": "34023232-39ab-4d8d-b890-e376ef8eecdc",
+    "version": [1, 0, 10],
     "min_engine_version": [1, 16, 0]
   },
   "modules": [
     {
       "description": "Zymekoh resources",
       "type": "resources",
-      "uuid": "9f2f99c1-46f3-4403-aeaa-f20f199dbfe3",
-      "version": [1, 0, 9]
+      "uuid": "e6682799-2746-43ff-a6a7-2698ce5fb99f",
+      "version": [1, 0, 10]
     }
   ],
   "metadata": {
